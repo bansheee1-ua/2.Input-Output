@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../Calculator/Calculator.csproj" />
+  <Project Path="../Millionaire/Millionaire.csproj" />
+  <Project Path="../Triangle/Triangle.csproj" />
+  <Project Path="LeapYear.csproj" />
+</Solution>
